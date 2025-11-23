@@ -88,7 +88,7 @@ namespace Scout_throug_the_fog__ROK_
             }
             base.WndProc(ref m);
         }
-        //Toa do
+        //Toa do Tests
         [StructLayout(LayoutKind.Sequential)]
         public struct RECT
         {

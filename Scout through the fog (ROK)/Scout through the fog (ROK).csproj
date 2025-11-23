@@ -6,8 +6,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{7E007290-9FC8-48DC-9D4A-B71256690BBD}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>Scout_throug_the_fog__ROK_</RootNamespace>
-    <AssemblyName>Scout throug the fog %28ROK%29</AssemblyName>
+    <RootNamespace>Scout_through_the_fog__ROK_</RootNamespace>
+    <AssemblyName>Scout through the fog %28ROK%29</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
@@ -79,6 +79,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
