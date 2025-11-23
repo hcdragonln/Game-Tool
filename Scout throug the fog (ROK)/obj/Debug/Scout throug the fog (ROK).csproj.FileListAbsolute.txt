@@ -1,0 +1,41 @@
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x64\concrt140.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x64\cvextern.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x64\msvcp140.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x64\opencv_videoio_ffmpeg411_64.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x64\vcruntime140.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x86\concrt140.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x86\cvextern.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x86\msvcp140.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x86\opencv_videoio_ffmpeg411.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\x86\vcruntime140.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\Scout throug the fog (ROK).exe.config
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\Scout throug the fog (ROK).exe
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\Scout throug the fog (ROK).pdb
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\Emgu.CV.UI.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\Emgu.CV.World.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\KAutoHelper.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\ZedGraph.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\Emgu.CV.UI.xml
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\Emgu.CV.World.xml
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\ZedGraph.xml
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\de\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\es\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\fr\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\hu\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\it\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\ja\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\pt\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\ru\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\sk\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\sv\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\tr\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\zh-cn\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\bin\Debug\zh-tw\ZedGraph.resources.dll
+D:\Game-Tool\Scout throug the fog (ROK)\obj\Debug\Scout throug the fog (ROK).csproj.AssemblyReference.cache
+D:\Game-Tool\Scout throug the fog (ROK)\obj\Debug\Scout_throug_the_fog__ROK_.Form1.resources
+D:\Game-Tool\Scout throug the fog (ROK)\obj\Debug\Scout_throug_the_fog__ROK_.Properties.Resources.resources
+D:\Game-Tool\Scout throug the fog (ROK)\obj\Debug\Scout throug the fog (ROK).csproj.GenerateResource.cache
+D:\Game-Tool\Scout throug the fog (ROK)\obj\Debug\Scout throug the fog (ROK).csproj.CoreCompileInputs.cache
+D:\Game-Tool\Scout throug the fog (ROK)\obj\Debug\Scout th.A2D6FCD8.Up2Date
+D:\Game-Tool\Scout throug the fog (ROK)\obj\Debug\Scout throug the fog (ROK).exe
+D:\Game-Tool\Scout throug the fog (ROK)\obj\Debug\Scout throug the fog (ROK).pdb
